@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+
+<style>
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Glass Card */
+.container {
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.2);
+    padding: 3rem;
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 520px;
+    color: white;
+}
+
+/* Title */
+h1 {
+    font-size: 2.7rem;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Button */
+.btn {
+    background: linear-gradient(45deg, #ff6a00, #ff2e63);
+    padding: 18px 35px;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* Hover Effect */
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🍽️ Welcome to Mood Food World</h1>
+    <p>Discover the perfect food & beverages based on how you feel today.</p>
+
+    <a href="wish" class="btn">
+        🎯 Find My Mood Food
+    </a>
+</div>
+
+</body>
+</html>

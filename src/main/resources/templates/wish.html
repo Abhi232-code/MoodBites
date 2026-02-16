@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make A Wish</title>
+
+<style>
+
+/* Deep Purple background inspired by your image */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0b021d; /* Deep Dark Purple */
+    background-image: linear-gradient(135deg, #0b021d 0%, #25064d 100%);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Glass Card - darkened to match the theme */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); /* Very subtle transparency */
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+    width: 420px;
+    text-align: center;
+}
+
+/* Yellow Accent Theme */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #FFD700; /* Gold/Yellow */
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #FFD700; /* Yellow Labels */
+    text-align: left;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Yellow Inputs with Black Text */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 2px solid #FFD700;
+    background-color: #FFD700; /* Yellow Background */
+    color: #000; /* Black Text */
+    font-weight: bold;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Yellow Button with Black Text */
+button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    background: #FFD700; /* Bright Yellow */
+    color: #000; /* Black Text */
+    font-weight: 800;
+    font-size: 1rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #ffec3d; /* Lighter Yellow on hover */
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+}
+
+.pointers {
+    text-align: left;
+    font-size: 0.85rem;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 215, 0, 0.2);
+    color: #ccc;
+}
+
+.pointers span {
+    color: #FFD700;
+    margin-right: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glass-card">
+    <h1>Make A Wish ✨</h1>
+    <p>Share your thoughts with the universe.</p>
+
+    <form action="/wishSave" method="post">
+        <label>Enter Your Name</label>
+        <input type="text" name="name" placeholder="Type here...">
+
+        <label>Enter Your Age</label>
+        <input type="number" name="age" placeholder="25">
+
+        <label>Tell Us How You Feel</label>
+        <select name="emotion">
+            <option value="happy">Happy 😊</option>
+            <option value="sad">Sad 😢</option>
+            <option value="moderate">Moderate 😐</option>
+            <option value="tensed">Tensed 😰</option>
+            <option value="anxious">Anxious 😟</option>
+            <option value="excited">Excited 🤩</option>
+            <option value="calm">Calm 😌</option>
+            <option value="confident">Confident 😎</option>
+            <option value="angry">Angry 😡</option>
+            <option value="lonely">Lonely 😔</option>
+        </select>
+
+        <button type="submit">Submit Your Wish</button>
+    </form>
+
+    <div class="pointers">
+        <p><span>✨</span> Be as honest as you can.</p>
+        <p><span>✨</span> Every wish is kept private.</p>
+        <p><span>✨</span> Positive vibes only!</p>
+    </div>
+</div>
+
+</body>
+</html>
